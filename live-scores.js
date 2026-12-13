@@ -3,8 +3,8 @@ import { groupFixtures, renderTournamentContent, teamMembersByName } from './tou
 
 renderTournamentContent();
 
-const supabaseUrl = 'https://btqoyjaaurkwyojudyei.supabase.co';
-const supabaseKey = 'sb_publishable_v70fZigwPbN_XlcTGywLgg_oHT8PkjN';
+const supabaseUrl = 'https://tajgnnyrcnxnqxzevpxi.supabase.co';
+const supabaseKey = 'sb_publishable_sd08FV3RyUXzCKHLThiw9w_i4wtdCYH';
 const supabase = createClient(supabaseUrl, supabaseKey, {
   auth: { persistSession: false, autoRefreshToken: false, detectSessionInUrl: false },
 });
