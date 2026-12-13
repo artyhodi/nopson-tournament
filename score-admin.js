@@ -1,8 +1,8 @@
 import { createClient } from 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.57.4/+esm';
 
 const supabase = createClient(
-  'https://btqoyjaaurkwyojudyei.supabase.co',
-  'sb_publishable_v70fZigwPbN_XlcTGywLgg_oHT8PkjN'
+  'https://tajgnnyrcnxnqxzevpxi.supabase.co',
+  'sb_publishable_sd08FV3RyUXzCKHLThiw9w_i4wtdCYH'
 );
 
 const authPanel = document.querySelector('#auth-panel');
